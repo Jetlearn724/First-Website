@@ -1,0 +1,14 @@
+body{
+text-align: center;
+background-color: rgb(22, 148, 106);
+}
+
+p{
+    margin-top: 400px;
+    font-size: 30px;
+}
+
+/*mobile = 576px
+tablet = 768px
+laptop = 992px
+desktop = 1200px*/
